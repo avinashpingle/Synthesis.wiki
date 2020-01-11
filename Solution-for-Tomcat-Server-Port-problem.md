@@ -1,0 +1,1 @@
+If your tomcat server port is already busy and showing initialization error,Then double click on server tab in eclipse and just change the port no in server configuration
